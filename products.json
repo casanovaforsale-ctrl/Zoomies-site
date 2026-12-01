@@ -36,6 +36,20 @@
       "alt": "Smart rolling ball dog toy, automatic moving bouncing ball for small dogs and puppies",
       "price": "15.99",
       "stock": 106
+    },
+    {
+      "id": "1732914725927162817",
+      "title": "Self-Cleaning Slicker Brush for Dogs and Cats",
+      "alt": "Self-cleaning slicker brush for dogs and cats",
+      "price": "14.99",
+      "stock": 50
+    },
+    {
+      "id": "1732914725152592833",
+      "title": "Dog Hoodie for Small Dogs, Warm Fleece Puppy Sweater with Drawstring Hood",
+      "alt": "Dog hoodie for small dogs, warm fleece puppy sweater with drawstring hood",
+      "price": "14.99",
+      "stock": 688
     }
   ]
 }
