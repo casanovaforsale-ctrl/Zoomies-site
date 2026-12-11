@@ -1,20 +1,20 @@
 {
   "_about": "The shop list. tools/build.py turns it into the product cards and the search-engine product data. Only live TikTok Shop listings belong here. ATLAS can rewrite this file when listings change; the link for each card is built from its TikTok product id.",
-  "updated": "2026-12-06",
+  "updated": "2026-12-10",
   "products": [
     {
       "id": "1732679436000072641",
       "title": "Dog and Cat Eye Drops, Gentle Daily Tear Stain Cleaner",
       "alt": "Bottle of gentle eye drops for dogs and cats",
       "price": "16.99",
-      "stock": 750
+      "stock": 734
     },
     {
       "id": "1732827053735580609",
       "title": "Avocado Print Dog Pajamas, Soft Cotton 4-Leg Jumpsuit Onesie for Small Dogs",
       "alt": "Avocado print dog pajamas, soft cotton 4-leg jumpsuit onesie for small dogs",
       "price": "15.99",
-      "stock": 127
+      "stock": 126
     },
     {
       "id": "1732827057145746369",
@@ -35,7 +35,7 @@
       "title": "Smart Rolling Ball Dog Toy, Automatic Moving Bouncing Ball for Small Dogs and Puppies",
       "alt": "Smart rolling ball dog toy, automatic moving bouncing ball for small dogs and puppies",
       "price": "15.99",
-      "stock": 1
+      "stock": 0
     },
     {
       "id": "1732914725927162817",
